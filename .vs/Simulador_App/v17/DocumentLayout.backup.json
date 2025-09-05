@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josej\\Desktop\\cuc\\programacion\\Proyecto\\Proyecto Alcance 2\\Simulador_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A7F2B46-5294-456C-B116-582D71333F2B}|Simulador_App\\Simulador_App.csproj|c:\\users\\josej\\desktop\\cuc\\programacion\\proyecto\\proyecto alcance 2\\simulador_app\\simulador_app\\frm_principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A7F2B46-5294-456C-B116-582D71333F2B}|Simulador_App\\Simulador_App.csproj|solutionrelative:simulador_app\\frm_principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Frm_Principal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\programacion\\Proyecto\\Proyecto Alcance 2\\Simulador_App\\Simulador_App\\Frm_Principal.cs",
+              "RelativeDocumentMoniker": "Simulador_App\\Frm_Principal.cs",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\programacion\\Proyecto\\Proyecto Alcance 2\\Simulador_App\\Simulador_App\\Frm_Principal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Simulador_App\\Frm_Principal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T18:36:09.03Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

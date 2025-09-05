@@ -1,0 +1,148 @@
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.AssemblyReference.cache
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Frm_Principal.resources
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Properties.Resources.resources
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.GenerateResource.cache
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.CoreCompileInputs.cache
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe.config
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\bin\Debug\Simulador_App.pdb
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.pdb
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe.config
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.dll
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.xml
+C:\Users\josej\source\repos\Simulador_App\Simulador_App\obj\Debug\Simulado.8B2A77DD.Up2Date
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe.config
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Simulador_App.pdb
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.dll
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.dll
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.pdb
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.xml
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe.config
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Frm_Principal.resources
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Properties.Resources.resources
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.GenerateResource.cache
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulado.8B2A77DD.Up2Date
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe
+C:\Users\PC\Downloads\Simulador_App\Simulador_App\obj\Debug\Simulador_App.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Simulador_App.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Frm_Principal.resources
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Properties.Resources.resources
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.GenerateResource.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulado.8B2A77DD.Up2Date
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Simulador_App\obj\Debug\Simulador_App.pdb
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe.config
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Simulador_App.pdb
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.dll
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.dll
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.pdb
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.xml
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe.config
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Frm_Principal.resources
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Properties.Resources.resources
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulado.8B2A77DD.Up2Date
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe
+C:\Users\PC\Desktop\Simulador_App\Simulador_App\obj\Debug\Simulador_App.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Simulador_App.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Frm_Principal.resources
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Properties.Resources.resources
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.GenerateResource.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulado.8B2A77DD.Up2Date
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\obj\Debug\Simulador_App.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Buffers.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.IO.Pipelines.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Memory.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Text.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.ValueTuple.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Buffers.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.IO.Pipelines.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Memory.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Text.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\System.ValueTuple.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Simulador_App.exe
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Simulador_App.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Buffers.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.IO.Pipelines.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Memory.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Text.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.ValueTuple.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Capa_Negocio.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Newtonsoft.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Buffers.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.IO.Pipelines.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Memory.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Text.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\System.ValueTuple.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\bin\Debug\Capa_Datos.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Frm_Principal.resources
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.Properties.Resources.resources
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.GenerateResource.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulado.8B2A77DD.Up2Date
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.exe
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Simulador_App\obj\Debug\Simulador_App.pdb

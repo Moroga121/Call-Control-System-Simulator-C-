@@ -1,0 +1,99 @@
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.dll
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.pdb
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\obj\Debug\Capa_Neg.64FC8661.Up2Date
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.dll
+C:\Users\PC\Downloads\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\obj\Debug\Capa_Neg.64FC8661.Up2Date
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.pdb
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.dll
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.pdb
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\obj\Debug\Capa_Neg.64FC8661.Up2Date
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.dll
+C:\Users\PC\Desktop\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\obj\Debug\Capa_Neg.64FC8661.Up2Date
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Buffers.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.IO.Pipelines.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Memory.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.ValueTuple.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Buffers.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.IO.Pipelines.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Memory.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\SIMULADOR\Simulador_App\Capa_Negocio\bin\Debug\System.ValueTuple.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Capa_Negocio.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Buffers.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.IO.Pipelines.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Memory.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Json.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.ValueTuple.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Capa_Datos.dll.config
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Buffers.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.IO.Pipelines.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Memory.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Text.Json.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\bin\Debug\System.ValueTuple.xml
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\obj\Debug\Capa_Neg.64FC8661.Up2Date
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.dll
+C:\Users\josej\Desktop\cuc\programacion\Proyecto\Proyecto Alcance 2\Simulador_App\Capa_Negocio\obj\Debug\Capa_Negocio.pdb
